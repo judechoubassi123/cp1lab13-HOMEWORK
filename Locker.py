@@ -1,3 +1,4 @@
+
 class Locker:
 
     def __init__(self, name, pin):
@@ -58,7 +59,6 @@ class Locker:
             status = "open"
 
         return f"Locker {self.name}: {status}"
-
 
 
 box = Locker("A12", 4410)
